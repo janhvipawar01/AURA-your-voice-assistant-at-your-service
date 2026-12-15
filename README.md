@@ -1,4 +1,4 @@
-# 🎙️ AuraVox
+# 🎙️ Aura
 
 ### AURA: your Python voice assistant, at your service
 
@@ -7,7 +7,7 @@
 ![Tests](https://img.shields.io/badge/Tests-19%20passing-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**AuraVox** is the home of **AURA**, a desktop voice assistant written in Python. Speak to it and it answers out loud. It can play songs, tell you the time, weather, news and COVID-19 numbers, search Google and Wikipedia, open websites, take photos and screenshots, and tell jokes.
+**AURA**, a desktop voice assistant written in Python. Speak to it and it answers out loud. It can play songs, tell you the time, weather, news and COVID-19 numbers, search Google and Wikipedia, open websites, take photos and screenshots, and tell jokes.
 
 AURA draws its inspiration from assistants like Google Assistant, Cortana and Siri. It started as a B.E. mini project at Terna Engineering College (University of Mumbai, 2020-21) and led to the paper *"AURA - Your Virtual Assistant, at Your Service"* (ICCIML 2022, Springer).
 
@@ -93,8 +93,8 @@ AURA's "understanding" is **rule-based keyword matching**, not machine learning.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/janhvipawar01/AuraVox.git
-cd AuraVox
+git clone https://github.com/janhvipawar01/Aura.git
+cd Aura
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
@@ -130,7 +130,7 @@ setx OPENWEATHER_API_KEY "your_key_here"          # Windows (reopen the terminal
 ## Project structure
 
 ```
-AuraVox/
+Aura/
 ├── aura/
 │   ├── assistant.py     # keyword rules and the main loop
 │   ├── skills.py        # one function per feature
