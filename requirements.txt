@@ -1,0 +1,9 @@
+SpeechRecognition>=3.8.1
+pyttsx3>=2.90
+pywhatkit>=3.9
+wikipedia>=1.4.0
+pyjokes>=0.6.0
+requests>=2.25
+ecapture>=0.0.1
+pyscreenshot>=3.0
+PyAudio>=0.2.11   # needs a prebuilt wheel on Windows, see README
