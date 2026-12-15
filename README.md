@@ -177,13 +177,7 @@ The original mini project was a single script. This repository reorganizes it an
 
 ## Team
 
-Developed at **Terna Engineering College, Navi Mumbai** (University of Mumbai), Department of Computer Engineering, 2020-21.
-
-- Janhvi Pawar
-- Disha Shetty
-- Aparna Ajith
-
-**Guide:** Prof. Randeep Kaur Kahlon
+Developed at University of Mumbai, Department of Computer Engineering, 2020-21.
 
 ## License
 
