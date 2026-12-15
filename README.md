@@ -9,7 +9,7 @@
 
 **AURA**, a desktop voice assistant written in Python. Speak to it and it answers out loud. It can play songs, tell you the time, weather, news and COVID-19 numbers, search Google and Wikipedia, open websites, take photos and screenshots, and tell jokes.
 
-AURA draws its inspiration from assistants like Google Assistant, Cortana and Siri. It started as a B.E. mini project at Terna Engineering College (University of Mumbai, 2020-21) and led to the paper *"AURA - Your Virtual Assistant, at Your Service"* (ICCIML 2022, Springer).
+AURA draws its inspiration from assistants like Google Assistant, Cortana and Siri. It started as a B.E. mini project at University of Mumbai, 2020-21 and led to the paper *"AURA - Your Virtual Assistant, at Your Service"* (ICCIML 2022, Springer).
 
 ---
 
